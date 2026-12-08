@@ -111,3 +111,9 @@ The other numeric fields are not documented anywhere in this repository. The las
 `Database.webloc` opens the Google Sheet that tracks these runs:
 
 https://docs.google.com/spreadsheets/d/1ItOX_c4Fl9ogZFFttPdF4qPvSObjproBlc9iG-j9T2E/edit
+
+## Acknowledgements
+
+*National Library of the Czech Republic*
+
+Realized with the support of the institutional research of the National Library of the Czech Republic, funded by the Ministry of Culture of the Czech Republic as part of the long-term conceptual development of the research organization.
